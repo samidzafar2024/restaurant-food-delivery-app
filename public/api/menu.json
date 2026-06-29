@@ -1,0 +1,34 @@
+{
+  "menu": [
+    {
+      "id": 1,
+      "name": "Salads",
+      "image": "/assets/menu/01.jpg"
+    },
+    {
+      "id": 2,
+      "name": "Meat",
+      "image": "/assets/menu/02.jpg"
+    },
+    {
+      "id": 3,
+      "name": "Pasta",
+      "image": "/assets/menu/03.jpg"
+    },
+    {
+      "id": 4,
+      "name": "Soups",
+      "image": "/assets/menu/04.jpg"
+    },
+    {
+      "id": 5,
+      "name": "Hot meals",
+      "image": "/assets/menu/05.jpg"
+    },
+    {
+      "id": 6,
+      "name": "Fish",
+      "image": "/assets/menu/06.jpg"
+    }
+  ]
+}

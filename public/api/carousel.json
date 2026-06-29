@@ -1,0 +1,16 @@
+{
+  "carousel": [
+    {
+      "id": 1,
+      "banner": "/assets/banners/01.jpg"
+    },
+    {
+      "id": 2,
+      "banner": "/assets/banners/01.jpg"
+    },
+    {
+      "id": 3,
+      "banner": "/assets/banners/01.jpg"
+    }
+  ]
+}
